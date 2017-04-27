@@ -52,14 +52,3 @@ The purpose of this function is be able to add a third party to builder function
 
 **20170419** change link to 'review' not done   - done
 
-## Notes
-
-**20170419** Please remove diaganostics (file_put_contents) from code. - done
-
-## Please ignore
-
-1. New email
-2. Multiple customer login as customer and click 'Order Job' does not work on multiple but works on single.
-3. Remove Jobs Submitted from Third Party page.  All links should be Review and show shame form as Jobs Forwarded 
-
-
