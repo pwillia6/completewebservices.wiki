@@ -1,4 +1,3 @@
-# Changes to Meyer Detailing App
 
 Note: Test in **bold** means something needs to be added or modified.  If not in bold then it is background information on existing functionality.
 
